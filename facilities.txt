@@ -1,0 +1,5 @@
+F001,Badminton Court A,Badminton,4,20.00,AVAILABLE
+F002,Badminton Court B,Badminton,4,20.00,AVAILABLE
+F003,Basketball Court,Basketball,20,60.00,AVAILABLE
+F004,Fitness Room,Gym,25,15.00,AVAILABLE
+F005,Exercise Studio,Classes,30,40.00,AVAILABLE
