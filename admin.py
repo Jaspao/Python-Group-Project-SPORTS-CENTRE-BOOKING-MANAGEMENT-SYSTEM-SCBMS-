@@ -6,7 +6,6 @@ MEMBER_FILE = "members.txt"
 BOOKING_FILE = "bookings.txt"
 CLASS_FILE = "classes.txt"
 REGISTRATION_FILE = "registrations.txt"
-DIGITS = "0123456789"
 
 #create menu
 def create():
@@ -96,7 +95,7 @@ def delete():
 def admin_menu():
     print("=== ActiveLife Sports Centre: Administrator ===")
     while True:
-        print("\n=== MAIN MENU ===")
+        print("\n=== Centre Administration Menu ===")
         print("1. Create")
         print("2. View / Search")
         print("3. Update")
